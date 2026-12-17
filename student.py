@@ -1,5 +1,5 @@
 student_name ="roopasri"
-marks=100
+marks=80
 print("student management system")
 print("student name:",student_name)
 print("marks:",marks)
